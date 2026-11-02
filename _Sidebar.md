@@ -7,7 +7,6 @@
 - [Обновления и версии](Updates-and-Releases)
 - [Диагностика](Troubleshooting)
 - [Частые вопросы](FAQ)
-- [Как устроен проект](Project-Architecture)
 
 **Инструкции по моделям**
 

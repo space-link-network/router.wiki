@@ -10,6 +10,5 @@
 - [Обновления и версии](Updates-and-Releases)
 - [Диагностика](Troubleshooting)
 - [Частые вопросы](FAQ)
-- [Как устроен проект](Project-Architecture)
 
 Поддержка: [Telegram](https://t.me/space_link_support) · [support@space-link.app](mailto:support@space-link.app)
